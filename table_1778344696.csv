@@ -1,0 +1,8 @@
+File,What It Does
+dashboard.py,"Interactive Streamlit web app with heat map, calculus charts, leaderboards"
+congress_trades.csv,"5,000+ synthetic trades from ~200 politicians"
+heat_map_rankings.csv,Calculated heat scores for all 98 stocks
+congressional_trade_heat_map.png,Static 4-panel visualization
+detailed_calculus_analysis.png,Top 6 stocks velocity + exposure deep-dive
+requirements.txt,All Python dependencies
+README.md,Full documentation
